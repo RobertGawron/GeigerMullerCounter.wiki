@@ -1,6 +1,6 @@
 Device to monitor radioactivity around us.
 
-![](https://2.bp.blogspot.com/-HOL-uuolCEo/V5UMeWR1wXI/AAAAAAAAE6M/a4t4qo7ih3olPV-7vicHQuEZJDTa3fXSgCLcB/s800/IMG_2557.JPG)
+![](https://2.bp.blogspot.com/-ke0Kz7dCDug/V7MQMu9AsuI/AAAAAAAAE68/NHcmDfV0X0QVc0_qt7CO_adZsUfiJmJzgCLcB/s800/IMG_2568.JPG)
 
 Circuit uses MC34063 DC/DC step up converter to produce required high voltage for the GM tube, comarator to filer noises and a bunch of discrete elements. It's made on a small, single layer PCB.
 
