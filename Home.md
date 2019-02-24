@@ -6,7 +6,7 @@ Circuit uses MC34063 DC/DC step up converter to produce required high voltage fo
 
 In the original construction, three STS-5 Gm tubes are used, but only one is sufficient. By changing parameters of the DC/DC converter, this device can be used with other types of GM tubes.
 
-![](http://4.bp.blogspot.com/-CHwm_9dNHu0/VX3h7rFJwlI/AAAAAAAAEdI/Ws_LYQmJHVM/s800/gm-circuit.png)
+![](https://2.bp.blogspot.com/-EIKH1JxGsAA/XGlT0g4TvbI/AAAAAAAAHDU/bvJSTFuuPtI6bgFv8K9JLSGRVzB1Q4QEwCLcBGAs/s1600/p1d3tme2on1f1i1c1i1oii10ihnt04.png)
 
 Arduino is used to parse and display results to user.
 
