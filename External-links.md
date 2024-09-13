@@ -1,1 +1,0 @@
-[OpenGDB setup](https://cycling-touring.net/2018/12/flashing-and-debugging-stm32-microcontrollers-under-linux)
